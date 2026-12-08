@@ -85,6 +85,14 @@ Beslutet mejlas till det Google-konto du är inloggad med.
 
 ## Prompt att klistra in i Claude
 
+Prompten fungerar i vilken Claude som helst, du behöver ingen särskild app:
+
+- **Bara chatten (claude.ai eller appen):** Claude ger dig länkarna och guidar dig, och du klickar själv. Det räcker gott.
+- **Med Claude i Chrome (webbläsartillägget):** Claude kan öppna sidorna åt dig i din egen Chrome, där du redan är inloggad på Google. Det är smidigast för steg 3.
+- **BankID** signerar du alltid själv i mobilen, oavsett vilken variant du använder.
+
+Påminnelsen i punkt 7 fungerar bara om din Claude kan schemalägga uppgifter. Annars lägger du den i kalendern.
+
 Om du vill att Claude guidar dig och kollar resultatet, klistra in det här:
 
 ```
@@ -120,4 +128,4 @@ Mitt namn är [För- och efternamn] och jag bor i [ort].
 
 ## Licens
 
-Texten är licensierad under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Du får dela och bearbeta den fritt, så länge du anger källan.
+Texten är licensierad under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Du får dela och bearbeta den fritt, så länge du anger källan. Hela licenstexten finns i [LICENSE](LICENSE).

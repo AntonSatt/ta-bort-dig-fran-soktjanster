@@ -1,0 +1,44 @@
+name: Något har ändrats
+description: En länk, ett flöde eller en uppgift i guiden stämmer inte längre.
+title: "[Ändrat] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tack för att du hjälper till att hålla guiden aktuell!
+
+        **Skriv inte in ditt namn, din adress eller ditt personnummer här.** Issues är publika. Skärmdumpar går bra om du suddar ut dina uppgifter först.
+  - type: dropdown
+    id: sajt
+    attributes:
+      label: Vilken sajt eller vilket steg gäller det?
+      options:
+        - Ratsit
+        - MrKoll
+        - Merinfo
+        - Eniro
+        - Hitta
+        - Birthday.se
+        - Upplysning.se
+        - Google (steg 3)
+        - Bakgrunden (domar och IMY)
+        - Annat
+    validations:
+      required: true
+  - type: textarea
+    id: vad
+    attributes:
+      label: Vad stämmer inte längre?
+      description: Till exempel en länk som leder fel, en knapp som bytt namn eller ett nytt steg i flödet.
+    validations:
+      required: true
+  - type: textarea
+    id: nu
+    attributes:
+      label: Hur ser det ut nu?
+      description: Ny länk eller hur flödet fungerar i dag, om du vet.
+  - type: input
+    id: datum
+    attributes:
+      label: När såg du det?
+      placeholder: t.ex. 2027-01-15
