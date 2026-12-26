@@ -1,6 +1,6 @@
 # Ta bort dig från Ratsit, MrKoll, Hitta och de andra
 
-En guide för att få bort ditt namn, din adress och din ålder från svenska söktjänster och sedan från Google. Med BankID tar det runt en halvtimme.
+En guide för att få bort ditt namn, din adress och din ålder från svenska söktjänster och sedan från Google. Med BankID tar själva sajterna runt en halvtimme. Räkna med att Google tar längre tid: gamla kopior kan ligga kvar i flera veckor, och de tas bort en länk i taget.
 
 > **Senast verifierad:** december 2026. Sajterna byter länkar och flöden ibland, och IMY:s beslut kan överklagas. Hittar du något som inte stämmer längre? [Öppna en issue](../../issues) eller skicka en PR.
 >
@@ -59,7 +59,7 @@ Tips: skicka från ett Gmail-alias som `dittnamn+gdpr@gmail.com`. Då ser du om 
 
 ## Steg 3 - Rensa Google (efter några dagar)
 
-Gamla sökträffar ligger kvar ett tag fast sidorna är borta. Sök på `"Förnamn Efternamn"` och kolla vad som ligger kvar.
+Gamla sökträffar ligger kvar ett tag fast sidorna är borta. Sök på `"Förnamn Efternamn"` och kolla vad som ligger kvar. Målet är att få bort adress och telefonnummer. Att själva namnet syns, till exempel på LinkedIn, är en annan sak.
 
 **A. Sidor som är borta** (personsidor hos MrKoll, Merinfo, Hitta och liknande)
 1. Gå till `search.google.com/search-console/remove-outdated-content` medan du är inloggad på Google.
@@ -76,9 +76,45 @@ Där fungerar verktyget ofta inte, eftersom sidorna byggs upp med JavaScript. G�
 
 Beslutet mejlas till det Google-konto du är inloggad med.
 
+**C. Hitta alla kopior på en gång**
+
+Det här är lätt att missa. Din egen profilsida är bara en av många. Adressen kan också ligga kvar i utdrag från sidor som egentligen handlar om någon annan. I ett verkligt fall fanns ett trettiotal sådana länkar kvar en månad efter att sajterna hade raderat personen.
+
+Leta på de här ställena:
+- **Söksidor för liknande namn** hos Hitta och Eniro, till exempel en annan stavning av ditt efternamn eller ditt förnamn plus en stadsdel.
+- **Grannars och tidigare hushållsmedlemmars sidor** hos MrKoll och Merinfo, där du har stått med på samma adress.
+
+Gör så här:
+1. Sök på `"Förnamn Efternamn"` och bläddra till sista sidan, inte bara de första.
+2. Sök en gång per sajt: `"Förnamn Efternamn" site:hitta.se`, och samma sak med `eniro.se`, `mrkoll.se`, `merinfo.se`, `ratsit.se` och `birthday.se`.
+3. Skriv upp varje länk där utdraget visar din adress eller ditt telefonnummer.
+4. Öppna sidan och kolla att du verkligen är borta där. Står du kvar måste sajten ta bort dig först (steg 1 och 2).
+5. Skicka in länkarna enligt A. Nekas en länk, ta den enligt B.
+
+**Vilket ord ska du skriva i A?** Det måste synas i det gamla utdraget men vara borta från sidan:
+
+| Sida | Ord som brukar passa |
+|---|---|
+| Söksida för ditt eget efternamn | Ditt gatunamn, eftersom andra med samma efternamn står kvar |
+| Söksida för ett annat namn | Ditt efternamn, eller gatunamnet om efternamnet finns kvar |
+| En grannes sida | Ditt efternamn, eftersom gatunamnet också är grannens |
+| Sidan finns inte längre | Inget ord behövs |
+
+**Vad svaren betyder:**
+- *Innehållet finns kvar på sidan:* ordet står fortfarande där. Prova ett annat ord.
+- *Inaktuellt innehåll saknas i index:* Google hittar inte ordet i sin sparade kopia. Kontrollera att länken är exakt den från sökträffen, även delen efter `?`. Syns adressen ändå i sökningen, använd B.
+
+Söker du mycket på kort tid kan Google visa en CAPTCHA. Vänta en stund och fortsätt sedan.
+
+**D. Bing**
+
+Bing har en egen databas, och borttagningar hos Google påverkar den inte. Sök på ditt namn på `bing.com` också. Gamla träffar anmäls i Bings Content Removal Tool, som kräver ett Microsoft-konto.
+
 ## Steg 4 - Följ upp
 
 - Sök på dig själv på varje sajt efter ett par dagar.
+- Slå på **Aktivera övervakning** på Googles sida `myactivity.google.com/results-about-you`. Då säger Google till när dina kontaktuppgifter dyker upp i nya träffar, så du slipper leta själv. Fyll i både nuvarande och tidigare adress.
+- Kolla statusen på dina begäranden hos Google efter några dagar och ta om dem som nekats.
 - Har en sajt inte svarat på ditt mejl inom en månad kan du anmäla dem till IMY (`imy.se`). Spara skärmdumpar och de skickade mejlen som underlag.
 
 ---
@@ -115,9 +151,13 @@ Gör så här:
 4. Skriv mejl till sajterna som kräver det, utan personnummer och ID-kopia.
 5. Kontrollera efteråt att jag verkligen är borta genom att söka på mitt
    namn på varje sajt.
-6. Hjälp mig sedan ta bort gamla Google-träffar: verktyget "Uppdatera
-   inaktuellt innehåll" för borttagna sidor och "Ta bort resultat" /
-   "Resultat om dig" för träffar som fortfarande visar min hemadress.
+6. Hjälp mig sedan ta bort gamla träffar på Google. Sök på mitt namn till
+   sista sidan och en gång per sajt med site:, även söksidor för liknande
+   namn och grannars sidor. Lista alla länkar där utdraget visar min adress
+   eller mitt telefonnummer. Använd "Uppdatera inaktuellt innehåll" och ta
+   de som nekas via "Ta bort resultat" / "Resultat om dig". Kolla Bing
+   också. Visa mig listan och vänta på mitt ja innan du skickar in något,
+   och låt mig lösa eventuella CAPTCHA.
 7. Om du kan, lägg in en påminnelse om några dagar för att kolla om allt
    är borta.
 
